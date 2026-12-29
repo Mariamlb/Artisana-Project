@@ -1,0 +1,97 @@
+/* Commandes.css */
+
+.commandes-title {
+  font-family: "Georgia", serif;
+  color: #1a1a1a;
+  font-size: 2.25rem;
+  font-weight: 700;
+  margin-bottom: 2rem;
+  margin-top: 0;
+}
+
+.commandes-card-table {
+  background-color: #ffffff;
+  border-radius: 1.5rem;
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.05);
+  padding: 2rem;
+  border: 1px solid #f0ece8;
+}
+
+.commandes-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.commandes-tr-head {
+  border-bottom: 1px solid #fcf6f0;
+}
+
+.commandes-th {
+  text-align: left;
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+  color: #8a8478;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+.commandes-tr-body {
+  border-bottom: 1px solid #fcf6f0;
+}
+
+.commandes-td-client {
+  padding-top: 1.5rem;
+  padding-bottom: 1.5rem;
+  font-weight: 500;
+}
+
+.commandes-td-produit {
+  color: #8a8478;
+}
+
+.commandes-td-empty {
+  padding-top: 1.5rem;
+  padding-bottom: 1.5rem;
+  text-align: center;
+  color: #8a8478;
+}
+
+/* Badges de statut */
+.badge-order-status {
+  padding: 0.25rem 1rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  border: 1px solid;
+  display: inline-block;
+}
+
+.badge-order-status.status-expediee {
+  background-color: #f0fdf4;
+  color: #15803d;
+  border-color: #dcfce7;
+}
+
+.badge-order-status.status-en-attente {
+  background-color: #fff7ed;
+  color: #c2410c;
+  border-color: #ffedd5;
+}
+
+/* Action Button */
+.btn-mark-delivered {
+  background-color: #c46a2e;
+  color: #ffffff;
+  font-size: 0.75rem;
+  padding: 0.375rem 0.75rem;
+  border-radius: 0.75rem;
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.btn-mark-delivered:hover {
+  background-color: #b45f28;
+}

@@ -1,0 +1,140 @@
+/* Profil.css */
+
+.profil-title {
+  font-family: "Georgia", serif;
+  color: #1a1a1a;
+  font-size: 2.25rem;
+  font-weight: 700;
+  margin-top: 0;
+  margin-bottom: 2rem;
+}
+
+.profil-card {
+  background-color: #ffffff;
+  border-radius: 28px;
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.05);
+  border: 1px solid #eee4d8;
+  padding: 2rem;
+  max-width: 64rem;
+  width: 100%;
+}
+
+/* Header Profil (Avatar + Name) */
+.profil-header-zone {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.profil-avatar-wrapper {
+  width: 7rem;
+  height: 7rem;
+  border-radius: 9999px;
+  border: 4px solid #ffffff;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  background-color: #f3f4f6;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.profil-avatar-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.profil-avatar-icon {
+  color: #9ca3af;
+}
+
+.profil-display-name {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin: 0;
+}
+
+/* Grid Form Layout */
+.profil-form {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .profil-form {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .profil-md-span-2 {
+    grid-column: span 2 / span 2;
+  }
+}
+
+.profil-label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #4a3c31;
+}
+
+.profil-input {
+  width: 100%;
+  background-color: #fbf8f3;
+  border: 1px solid #e8ddd0;
+  border-radius: 0.75rem;
+  padding: 0.75rem 1rem;
+  font-size: 0.875rem;
+  color: #3d3127;
+  box-sizing: border-box;
+  transition: all 0.2s ease;
+}
+
+.profil-input:focus {
+  outline: none;
+  border-color: #c46a2e;
+  box-shadow: 0 0 0 2px rgba(196, 106, 46, 0.2);
+}
+
+.profil-input:disabled {
+  background-color: #f3f4f6;
+  color: #9ca3af;
+  cursor: not-allowed;
+  border-color: #e5e7eb;
+}
+
+.profil-input::placeholder {
+  color: #b0a296;
+}
+
+/* Submit Button */
+.profil-submit-btn {
+  width: 100%;
+  background-color: #c46a2e;
+  color: #ffffff;
+  padding: 0.75rem;
+  border: none;
+  border-radius: 0.75rem;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 10px 20px rgba(196, 106, 46, 0.15);
+  transition: background-color 0.2s ease;
+}
+
+.profil-submit-btn:hover {
+  background-color: #b45f28;
+}
+
+/* Loading State */
+.profil-loading {
+  padding: 2rem;
+  text-align: center;
+  color: #8a8478;
+  font-size: 0.875rem;
+}

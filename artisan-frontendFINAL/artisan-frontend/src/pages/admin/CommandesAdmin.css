@@ -1,0 +1,107 @@
+/* CommandesAdmin.css */
+
+.commandes-title {
+  font-family: "Georgia", serif;
+  color: #1a1a1a;
+  font-size: 2.25rem;
+  font-weight: 700;
+  margin-top: 0;
+  margin-bottom: 0.5rem;
+}
+
+.commandes-subtitle {
+  color: #8a8478;
+  margin-top: 0;
+  margin-bottom: 2rem;
+}
+
+.table-container {
+  background-color: #ffffff;
+  border-radius: 24px;
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.05);
+  border: 1px solid #f0ece8;
+  padding: 2rem;
+  overflow-x: auto;
+}
+
+.commandes-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+/* Header Cells */
+.commandes-th {
+  color: #8a8478;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  text-align: left;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid #fcf6f0;
+}
+
+/* Body Styling */
+.commandes-tbody {
+  color: #1a1a1a;
+}
+
+.commandes-tr {
+  border-bottom: 1px solid #fcf6f0;
+}
+
+.commandes-tr:last-child {
+  border-bottom: none;
+}
+
+.commandes-td {
+  padding-top: 1.25rem;
+  padding-bottom: 1.25rem;
+  vertical-align: middle;
+}
+
+.client-name {
+  font-weight: 500;
+}
+
+.product-name {
+  color: #4a4a4a;
+}
+
+.artisan-name {
+  color: #8a8478;
+}
+
+.order-total {
+  font-weight: 700;
+  color: #c56d3f;
+}
+
+/* Status Badges Base */
+.status-badge {
+  padding: 0.25rem 1rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  border: 1px solid transparent;
+  display: inline-block;
+}
+
+/* Dynamic Status Customization */
+.status-badge.status-expediee {
+  background-color: #f0fdf4;
+  color: #15803d;
+  border-color: #dcfce7;
+}
+
+.status-badge.status-pending {
+  background-color: #fff7ed;
+  color: #c2410c;
+  border-color: #ffedd5;
+}
+
+/* Empty State */
+.commandes-empty-row {
+  padding: 1.25rem;
+  text-align: center;
+  color: #8a8478;
+}

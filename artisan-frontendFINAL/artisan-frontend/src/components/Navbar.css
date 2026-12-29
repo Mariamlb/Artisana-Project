@@ -1,0 +1,345 @@
+
+/* =========================
+   NAVBAR PREMIUM ARTISANA
+========================= */
+
+/* Barre principale */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  width: 100%;
+  background: linear-gradient(135deg, #a24614 0%, #c4622d 50%, #d98b3a 100%);
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.08);
+  transition: all 0.35s ease;
+}
+
+/* Effet au scroll */
+.navbar--scrolled {
+  background: rgba(158, 81, 18, 0.96);
+  backdrop-filter: blur(14px);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+}
+
+/* Contenu interne */
+.navbar__inner {
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+  padding: 0 2rem;
+  height: 76px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+}
+
+/* =========================
+   LOGO
+========================= */
+
+.navbar__logo {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex-shrink: 0;
+  cursor: pointer;
+}
+
+.navbar__logo-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.1;
+}
+
+.navbar__logo-text em {
+  font-family: "Playfair Display", serif;
+  font-style: italic;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #ffffff;
+  letter-spacing: -0.01em;
+}
+
+.navbar__logo-text small {
+  font-family: "Jost", sans-serif;
+  font-size: 0.68rem;
+  font-weight: 400;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+/* =========================
+   NAVIGATION
+========================= */
+
+.navbar__nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.2rem;
+  flex: 1;
+  flex-wrap: wrap;
+}
+
+/* liens */
+.navbar__link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+
+  font-family: "Jost", sans-serif;
+  font-weight: 500;
+  font-size: 0.92rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: #ffffff;
+
+  position: relative;
+  cursor: pointer;
+  transition: all 0.3s ease;
+
+  padding: 8px 4px;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+/* icones */
+.navbar__link i,
+.navbar__btn i {
+  font-size: 17px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+}
+
+/* underline */
+.navbar__link::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 2px;
+  border-radius: 999px;
+  background: #ffffff;
+  transition: width 0.3s ease;
+}
+
+.navbar__link:hover::after {
+  width: 100%;
+}
+
+/* =========================
+   BOUTONS ESPACE
+========================= */
+
+.navbar__link--btn {
+  padding: 0.75rem 1.2rem;
+  border-radius: 999px;
+
+  border: 1px solid rgba(255, 255, 255, 0.35);
+
+  background: rgba(255, 255, 255, 0.14);
+
+  backdrop-filter: blur(10px);
+
+  transition: all 0.3s ease;
+}
+
+.navbar__link--btn:hover {
+  background: rgba(255, 255, 255, 0.24);
+  transform: translateY(-1px);
+}
+
+/* =========================
+   ACTIONS
+========================= */
+
+.navbar__actions {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  margin-left: auto;
+}
+
+/* boutons icones */
+.navbar__btn {
+  width: 46px;
+  height: 46px;
+
+  border: none;
+  border-radius: 50%;
+
+  background: rgba(255, 255, 255, 0.14);
+
+  color: #ffffff;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  cursor: pointer;
+
+  backdrop-filter: blur(10px);
+
+  transition: all 0.3s ease;
+
+  position: relative;
+}
+
+.navbar__btn:hover {
+  background: rgba(255, 255, 255, 0.24);
+  transform: translateY(-2px);
+}
+
+/* Badge */
+.navbar__cart {
+  position: relative;
+}
+
+.navbar__badge {
+  position: absolute;
+  top: 2px;
+  right: 2px;
+
+  min-width: 18px;
+  height: 18px;
+
+  padding: 0 4px;
+
+  border-radius: 999px;
+
+  background: #ffffff;
+  color: #8c4b17;
+
+  font-size: 0.62rem;
+  font-weight: 700;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+}
+
+/* =========================
+   HAMBURGER
+========================= */
+
+.navbar__hamburger {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+
+  width: 44px;
+  height: 44px;
+
+  border: none;
+  background: transparent;
+
+  cursor: pointer;
+}
+
+.navbar__hamburger span {
+  display: block;
+  width: 22px;
+  height: 2px;
+
+  border-radius: 999px;
+  background: #ffffff;
+
+  transition: all 0.3s ease;
+  transform-origin: center;
+}
+
+.navbar__hamburger.open span:nth-child(1) {
+  transform: translateY(7px) rotate(45deg);
+}
+
+.navbar__hamburger.open span:nth-child(2) {
+  opacity: 0;
+}
+
+.navbar__hamburger.open span:nth-child(3) {
+  transform: translateY(-7px) rotate(-45deg);
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 992px) {
+  .navbar__nav {
+    gap: 0.8rem;
+  }
+
+  .navbar__link {
+    font-size: 0.82rem;
+  }
+
+  .navbar__link--btn {
+    padding: 0.65rem 1rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .navbar__inner {
+    padding: 0 1rem;
+    height: 72px;
+  }
+
+  .navbar__nav {
+    position: fixed;
+    top: 72px;
+    left: 0;
+    right: 0;
+
+    background: #ffffff;
+
+    flex-direction: column;
+    align-items: flex-start;
+
+    gap: 1rem;
+
+    padding: 2rem 1.5rem;
+
+    transform: translateY(-120%);
+    transition: transform 0.35s ease;
+
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+  }
+
+  .navbar__nav--open {
+    transform: translateY(0);
+  }
+
+  .navbar__link,
+  .navbar__link--btn {
+    width: 100%;
+    justify-content: flex-start;
+
+    color: #8c4b17;
+  }
+
+  .navbar__link::after {
+    background: #8c4b17;
+  }
+
+  .navbar__link--btn {
+    background: #f9f3eb;
+    border-color: #ecd7bf;
+  }
+
+  .navbar__hamburger {
+    display: flex;
+    align-items: center;
+  }
+}

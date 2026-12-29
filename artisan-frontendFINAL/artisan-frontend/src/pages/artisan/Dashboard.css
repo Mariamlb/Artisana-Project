@@ -1,0 +1,124 @@
+/* Dashboard.css */
+
+.dashboard-header {
+  margin-bottom: 2.5rem;
+}
+
+.dashboard-title {
+  font-size: 2.25rem;
+  font-weight: 700;
+  font-family: "Georgia", serif;
+  color: #1a1a1a;
+  margin: 0;
+}
+
+.dashboard-subtitle {
+  color: #8a8478;
+  margin-top: 0.5rem;
+}
+
+/* 1. Had l-grid huwa li ghadi ikoun 7adin l-cards rb3a */
+.dashboard-grid {
+  display: grid;
+  grid-template-cols: 1fr;
+  gap: 1.5rem;
+  width: 100%;
+}
+
+@media (min-width: 640px) {
+  .dashboard-grid {
+    grid-template-cols: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1024px) {
+  .dashboard-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+/* 2. Hada huwa l-fix dial l-card (bach ktaba makhrajch) */
+.dashboard-grid > div, 
+.card-stat-class-name { /* Ila kanti dayr class smitha f CardStat zidha hna */
+  background-color: #ffffff !important;
+  border-radius: 24px !important;
+  padding: 1.5rem !important; /* Zdna l-padding dakhli */
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.02) !important;
+  border: 1px solid #eee4d8 !important;
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: space-between !important;
+  min-height: 120px !important; /* minimum dial l-irtifa3 bach t-tnafas */
+  box-sizing: border-box !important;
+}
+
+/* 3. Ila bghiti t-forcer l-alwan w l-ktaba dakhlya dial CardStat tkon nqiya */
+.dashboard-grid h3, 
+.dashboard-grid p {
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+/* Rest of the style (Table part) */
+.dashboard-card-table {
+  background-color: #ffffff;
+  margin-top: 2.5rem;
+  border-radius: 1.5rem;
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.05);
+  padding: 2rem;
+  border: 1px solid #f0ece8;
+}
+
+.dashboard-section-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+  font-family: "Georgia", serif;
+  color: #c56d3f;
+}
+
+.dashboard-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.dashboard-tr-head {
+  border-bottom: 1px solid #fcf6f0;
+}
+
+.dashboard-th {
+  text-align: left;
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+  color: #8a8478;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+.dashboard-tr-body {
+  border-bottom: 1px solid #fcf6f0;
+}
+
+.dashboard-td-client {
+  padding-top: 1.25rem;
+  padding-bottom: 1.25rem;
+  font-weight: 500;
+}
+
+.dashboard-td-empty {
+  padding-top: 1.25rem;
+  padding-bottom: 1.25rem;
+  text-align: center;
+  color: #8a8478;
+}
+
+.dashboard-badge-status {
+  background-color: #fff9f2;
+  color: #c56d3f;
+  padding: 0.25rem 1rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  border: 1px solid rgba(197, 109, 63, 0.2);
+}

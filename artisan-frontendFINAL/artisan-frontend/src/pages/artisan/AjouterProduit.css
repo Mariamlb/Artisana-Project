@@ -1,0 +1,168 @@
+AjouterProduit.css
+
+.add-prod-title {
+  font-family: "Georgia", serif;
+  color: #1a1a1a;
+  font-size: 2.25rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+.add-prod-subtitle {
+  color: #8a8478;
+  margin-top: 0.5rem;
+}
+
+.add-prod-card {
+  background-color: #ffffff;
+  border-radius: 28px;
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.05);
+  border: 1px solid #eee4d8;
+  padding: 2rem;
+  max-width: 56rem;
+  width: 100%;
+}
+
+.add-prod-error {
+  margin-bottom: 1.5rem;
+  background-color: #fef2f2;
+  border: 1px solid #fecaca;
+  color: #b91c1c;
+  padding: 0.75rem 1rem;
+  border-radius: 0.75rem;
+  font-size: 0.875rem;
+}
+
+.add-prod-form {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .add-prod-form {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  
+  .md-col-span-2 {
+    grid-column: span 2 / span 2;
+  }
+}
+
+.add-prod-label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+  font-size: 0.875rem;
+  color: #4a3c31;
+}
+
+.add-prod-input {
+  width: 100%;
+  background-color: #fbf8f3;
+  border: 1px solid #e8ddd0;
+  border-radius: 0.75rem;
+  padding: 0.75rem 1rem;
+  font-size: 0.875rem;
+  color: #3d3127;
+  box-sizing: border-box;
+  transition: all 0.2s;
+}
+
+.add-prod-input::placeholder {
+  color: #b0a296;
+}
+
+.add-prod-input:focus {
+  outline: none;
+  border-color: #c46a2e;
+  box-shadow: 0 0 0 2px rgba(196, 106, 46, 0.2);
+}
+
+/* Custom File Button Styling */
+.add-prod-file-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  width: 100%;
+  background-color: #fbf8f3;
+  border: 2px dashed #e8ddd0;
+  border-radius: 0.75rem;
+  padding: 0.75rem 1rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #c46a2e;
+  cursor: pointer;
+  box-sizing: border-box;
+  transition: border-color 0.2s, color 0.2s;
+}
+
+.add-prod-file-btn:hover {
+  border-color: #c46a2e;
+}
+
+.add-prod-file-name {
+  font-size: 0.75rem;
+  color: #8a8478;
+  margin-top: 0.5rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-weight: 500;
+  background-color: #f5eee4;
+  padding: 0.5rem;
+  border-radius: 0.5rem;
+  border: 1px solid #eadfce;
+}
+
+/* Checkbox Row Styling */
+.add-prod-checkbox-row {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+}
+
+.add-prod-checkbox {
+  width: 1rem;
+  height: 1rem;
+  color: #c46a2e;
+  border-color: #e8ddd0;
+  border-radius: 0.25rem;
+  accent-color: #c46a2e;
+  cursor: pointer;
+}
+
+.add-prod-checkbox-label {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #4a3c31;
+  cursor: pointer;
+  user-select: none;
+}
+
+/* Submit Button */
+.add-prod-submit-btn {
+  width: 100%;
+  background-color: #c46a2e;
+  color: #ffffff;
+  padding: 0.75rem;
+  border: none;
+  border-radius: 0.75rem;
+  font-size: 1rem;
+  font-weight: 600;
+  box-shadow: 0 10px 20px rgba(196, 106, 46, 0.15);
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.add-prod-submit-btn:hover {
+  background-color: #b45f28;
+}
+
+.add-prod-submit-btn:disabled {
+  background-color: #dca685;
+  cursor: not-allowed;
+}

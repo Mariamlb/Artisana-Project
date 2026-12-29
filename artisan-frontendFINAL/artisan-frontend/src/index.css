@@ -1,0 +1,71 @@
+/* ─── 1. LES IMPORTS (DARORI HOMA STORA 1 O 2 FL-FICHER KAMEL) ────────── */
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght=0,400;0,600;0,700;1,400&family=Cormorant+Garamond:wght=300;400;500;600&family=Jost:wght=300;400;500&display=swap');
+
+/* ─── 2. TAILWIND V4 THEME CONFIGURATION ────────────────────────────── */
+@theme {
+  /* Les alwan dyalk nta */
+  --color-cream: #faf3e8;
+  --color-cream-dark: #f5ede0;
+  --color-cream-border: rgba(201, 168, 76, 0.3);
+  --color-gold: #c9a84c;
+  --color-gold-light: rgba(201, 168, 76, 0.15);
+  --color-charcoal: #2c2a24;
+  --color-charcoal-light: #5a5749;
+  --color-charcoal-muted: #8a8478;
+  --color-danger-bg: #fdecea;
+  --color-danger-border: #e57373;
+  --color-danger-text: #c62828;
+
+  /* Les alwan dyal l-client */
+  --color-cl-clay: #C4622D;
+  --color-cl-clay-light: #E07A46;
+  --color-cl-clay-dark: #8C3D18;
+  --color-cl-cream: #FAF3E8;
+  --color-cl-cream-dark: #F0E4CC;
+  --color-cl-gold: #C9A84C;
+  --color-cl-gold-light: #E6C97A;
+  --color-cl-charcoal: #2C2416;
+  --color-cl-warm-gray: #8A7968;
+  --color-cl-white: #FFFDF8;
+}
+
+/* ─── 3. BASE STYLES (HADO KI-JIW T7T MN LES IMPORTS) ────────────────── */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+}
+
+/* 🟢 ISOLATION COMPLÈTE DIAL L-STYLE DYALK (ARTISAN / ADMIN) */
+.artisan-body {
+  font-family: Arial, sans-serif !important;
+  background-color: #faf3e8 !important;
+  color: #2c2a24 !important;
+  min-height: 100vh;
+}
+
+/* 🔵 ISOLATION COMPLÈTE DIAL L-STYLE DYALHA (CLIENT / VITRINE) */
+.client-body {
+  font-family: 'Jost', sans-serif !important;
+  background-color: #FAF3E8 !important;
+  color: #2C2416 !important;
+  min-height: 100vh;
+  line-height: 1.6;
+}
+
+.client-body a { text-decoration: none; color: inherit; }
+.client-body button { cursor: pointer; border: none; background: none; font-family: inherit; }
+.client-body img { display: block; max-width: 100%; }
+
+/* ─── 4. SCROLLBARS GLOBALES ────────────────────────────────────────── */
+.artisan-body ::-webkit-scrollbar { width: 6px; }
+.artisan-body ::-webkit-scrollbar-track { background: #f5ede0; }
+.artisan-body ::-webkit-scrollbar-thumb { background: #c9a84c; border-radius: 3px; }
+
+.client-body ::-webkit-scrollbar { width: 6px; }
+.client-body ::-webkit-scrollbar-track { background: #F0E4CC; }
+.client-body ::-webkit-scrollbar-thumb { background: #C4622D; border-radius: 3px; }

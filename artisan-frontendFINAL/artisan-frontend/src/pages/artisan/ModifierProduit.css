@@ -1,0 +1,110 @@
+/* ModifierProduit.css */
+
+.modifier-container {
+  max-width: 42rem;
+  margin: 2rem auto;
+  padding: 2.5rem;
+  background-color: #ffffff;
+  border-radius: 32px;
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.05);
+  border: 1px solid #f0ece8;
+}
+
+.modifier-title {
+  font-family: "Georgia", serif;
+  color: #1a1a1a;
+  font-size: 2rem;
+  font-weight: 700;
+  text-align: center;
+  margin-top: 0;
+  margin-bottom: 2rem;
+}
+
+.modifier-error-box {
+  color: #ef4444;
+  background-color: #fef2f2;
+  padding: 1rem;
+  border-radius: 0.75rem;
+  border: 1px solid #fee2e2;
+  font-size: 0.875rem;
+  margin-bottom: 1.5rem;
+}
+
+.modifier-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.modifier-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.modifier-label {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #4a3c31;
+}
+
+.modifier-input {
+  width: 100%;
+  background-color: #fbf8f3;
+  border: 1px solid #e8ddd0;
+  border-radius: 0.75rem;
+  padding: 0.75rem 1rem;
+  font-size: 0.875rem;
+  color: #3d3127;
+  box-sizing: border-box;
+  transition: all 0.2s ease;
+}
+
+.modifier-input:focus {
+  outline: none;
+  border-color: #c46a2e;
+  box-shadow: 0 0 0 2px rgba(196, 106, 46, 0.2);
+}
+
+.modifier-textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+/* Photo Section */
+.modifier-current-img {
+  margin: 0.5rem 0;
+  border-radius: 0.75rem;
+  border: 1px solid #e8ddd0;
+  object-fit: cover;
+}
+
+.modifier-file-input {
+  padding: 0.25rem 0;
+  font-size: 0.875rem;
+  color: #8a8478;
+}
+
+/* Action Button */
+.modifier-submit-btn {
+  background-color: #c46a2e;
+  color: #ffffff;
+  padding: 0.875rem;
+  border: none;
+  border-radius: 0.75rem;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  margin-top: 1rem;
+  transition: background-color 0.2s ease;
+}
+
+.modifier-submit-btn:hover:not(:disabled) {
+  background-color: #b45f28;
+}
+
+.modifier-submit-btn:disabled {
+  background-color: #eadfce;
+  color: #8a8478;
+  cursor: not-allowed;
+}

@@ -1,0 +1,31 @@
+/* DashboardAdmin.css */
+
+.admin-title {
+  font-family: "Georgia", serif;
+  color: #1a1a1a;
+  font-size: 2.25rem;
+  font-weight: 700;
+  margin-top: 0;
+  margin-bottom: 0.5rem;
+}
+
+.admin-subtitle {
+  color: #8a8478;
+  font-size: 1rem;
+  margin: 0;
+}
+
+/* Grid Layout for Stats Cards */
+.admin-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* 2 مربعات ف السطر ف التلفون باش مايجيوش طوال بزاف */
+  gap: 1.5rem;
+  width: 100%;
+  margin-top: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .admin-stats-grid {
+    grid-template-columns: repeat(4, 1fr); /* 4 مربعات ف السطر ف البيسي والتابليت */
+  }
+}
